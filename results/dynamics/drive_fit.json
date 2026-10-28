@@ -1,0 +1,10 @@
+{
+  "seed": 17,
+  "true_drive": 1.25,
+  "fitted_drive": 1.2512076117999358,
+  "detuning": 0.7,
+  "shots_per_time": 1000,
+  "loss": 0.00012263378178733436,
+  "optimizer_success": true,
+  "trotter_steps": 64
+}

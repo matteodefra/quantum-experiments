@@ -1,0 +1,7 @@
+p,failure_rate,low,high,failures,decoder_refusals,shots,seed,code,decoder,noise
+0.005,0.001,0.000274273176083379,0.0036390101892285302,2,0,2000,2026,hgp13,component_min_weight,iid_depolarizing_per_data_qubit_per_round
+0.01,0.002,0.0007780147254709095,0.005131434404639974,4,0,2000,2026,hgp13,component_min_weight,iid_depolarizing_per_data_qubit_per_round
+0.02,0.009,0.005700452646339954,0.014182156837363747,18,0,2000,2026,hgp13,component_min_weight,iid_depolarizing_per_data_qubit_per_round
+0.04,0.0345,0.027351577595805796,0.04343325889027176,69,0,2000,2026,hgp13,component_min_weight,iid_depolarizing_per_data_qubit_per_round
+0.08,0.099,0.08666929961995225,0.11286822869565914,198,0,2000,2026,hgp13,component_min_weight,iid_depolarizing_per_data_qubit_per_round
+0.12,0.187,0.17051727772790592,0.20468283789001518,374,0,2000,2026,hgp13,component_min_weight,iid_depolarizing_per_data_qubit_per_round

@@ -1,0 +1,572 @@
+[
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "XIIIIIIII",
+    "syndrome": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "YIIIIIIII",
+    "syndrome": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "ZIIIIIIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IXIIIIIII",
+    "syndrome": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IYIIIIIII",
+    "syndrome": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IZIIIIIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIXIIIIII",
+    "syndrome": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIYIIIIII",
+    "syndrome": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIZIIIIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIXIIIII",
+    "syndrome": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIYIIIII",
+    "syndrome": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIZIIIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIXIIII",
+    "syndrome": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIYIIII",
+    "syndrome": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIZIIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIXIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIYIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIZIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIXII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIYII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIZII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIIXI",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIIYI",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIIZI",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIIIX",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIIIY",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Shor [[9,1,3]]",
+    "error": "IIIIIIIIZ",
+    "syndrome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "fidelity": 0.9999999999999996
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "XIIII",
+    "syndrome": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "YIIII",
+    "syndrome": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "ZIIII",
+    "syndrome": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IXIII",
+    "syndrome": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IYIII",
+    "syndrome": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IZIII",
+    "syndrome": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIXII",
+    "syndrome": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIYII",
+    "syndrome": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIZII",
+    "syndrome": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIIXI",
+    "syndrome": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIIYI",
+    "syndrome": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIIZI",
+    "syndrome": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIIIX",
+    "syndrome": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIIIY",
+    "syndrome": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "fidelity": 1.0
+  },
+  {
+    "code": "Five-qubit [[5,1,3]]",
+    "error": "IIIIZ",
+    "syndrome": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "fidelity": 1.0
+  }
+]

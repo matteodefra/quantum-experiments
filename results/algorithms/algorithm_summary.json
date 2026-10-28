@@ -1,0 +1,22 @@
+{
+  "seed": 7,
+  "shor_factors": [
+    3,
+    5
+  ],
+  "shor_attempts": [
+    {
+      "outcome": 32,
+      "phase": 0.5,
+      "order": null
+    },
+    {
+      "outcome": 48,
+      "phase": 0.75,
+      "order": 4
+    }
+  ],
+  "hhl_fidelity": 0.9999999999999998,
+  "hhl_success_probability": 0.15625000000000022,
+  "hhl_direction_residual": 3.787026844280481e-16
+}

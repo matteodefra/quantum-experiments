@@ -1,0 +1,49 @@
+{
+  "executed_at_utc": "2026-10-28T12:45:18.225337+00:00",
+  "python": "3.12.3",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pennylane": "0.45.1",
+    "qutip": "5.3.1",
+    "jax": "0.7.2",
+    "nbclient": "0.11.0"
+  },
+  "notebooks": [
+    {
+      "notebook": "00_start_here.ipynb",
+      "status": "passed",
+      "seconds": 2.719
+    },
+    {
+      "notebook": "01_gates_protocols.ipynb",
+      "status": "passed",
+      "seconds": 6.237
+    },
+    {
+      "notebook": "02_quantum_algorithms.ipynb",
+      "status": "passed",
+      "seconds": 5.228
+    },
+    {
+      "notebook": "03_error_correction.ipynb",
+      "status": "passed",
+      "seconds": 3.928
+    },
+    {
+      "notebook": "04_surface_qldpc.ipynb",
+      "status": "passed",
+      "seconds": 3.162
+    },
+    {
+      "notebook": "05_quantum_dynamics.ipynb",
+      "status": "passed",
+      "seconds": 2.981
+    },
+    {
+      "notebook": "06_differentiable_dynamics.ipynb",
+      "status": "passed",
+      "seconds": 7.054
+    }
+  ]
+}
